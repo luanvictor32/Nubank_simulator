@@ -1,0 +1,10 @@
+nubank_simulator/
+├── pubspec.yaml
+├── README.md
+└── lib/
+    ├── main.dart
+    └── screens/
+        ├── login_screen.dart
+        ├── home_screen.dart
+        ├── pix_screen.dart
+        └── edit_saldo_screen.dart
